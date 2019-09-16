@@ -2,4 +2,4 @@ This repository contains labelled haptic interaction data collected from Human-H
 
 In order to identify human interaction patterns, we have developed an application where two human subjects interact in a virtual environment through the haptic channel using SensAble Phantom Premium haptic devices. The application requires the subjects to coordinate their actions in order to move the rectangular object together in a 2D maze-like environment:
 
-![](HHIBehaviorDataset/media/setup.png)
+![](http://github.com/aysekyz/HHIBehaviorDataset/media/setup.png)
