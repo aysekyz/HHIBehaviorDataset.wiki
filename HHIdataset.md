@@ -72,5 +72,5 @@ Haptic Interaction Patterns in Dyadic Joint Object Manipulation</a></strong>. IE
 <p>
 The experimental procedure, and the details of how data is collected can be found in the 
 aforementioned paper. May you have any queries, please direct them to 
-Ayse Kucukyilmaz via e-mail:akucukyilmaz@lincoln.ac.uk
+Ayse Kucukyilmaz via e-mail:ayse.kucukyilmaz@nottingham.ac.uk
 </p>
