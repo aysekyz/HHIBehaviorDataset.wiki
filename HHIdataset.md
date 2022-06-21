@@ -65,7 +65,7 @@ If you are interested in using the dataset, please do so
 by citing the following paper:
 
 <p>
-<em>Cigil E. Madan, Ayse Kucukyilmaz, T. Metin Sezgin, and Cagatay Basdogan</em>. <strong><a href="pubs/Kucukyilmaz-Recognition-ToH15.pdf" target="_blank">Recognition of 
+<em>Cigil E. Madan, Ayse Kucukyilmaz, T. Metin Sezgin, and Cagatay Basdogan</em>. <strong><a href="https://nottingham-repository.worktribe.com/index.php/output/4040487/recognition-of-haptic-interaction-patterns-in-dyadic-joint-object-manipulation" target="_blank">Recognition of 
 Haptic Interaction Patterns in Dyadic Joint Object Manipulation</a></strong>. IEEE Transactions on Haptics, 8, no. 1, pp.54-66, 2015.
 </p>  
      		 
