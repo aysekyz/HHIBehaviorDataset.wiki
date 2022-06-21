@@ -49,7 +49,7 @@ During the experiment, the subjects are presented with two different scenes to o
 <dl>
 <dt>+ Raw Interaction Data </dt>
 	<dd>- Readme.txt (2.33 KB) [ <a href="https://github.com/aysekyz/HHIBehaviorDataset/blob/master/data/README.txt" target="_blank">download</a> ] </dd>
-    <dd>- Koc_haptic_HHI_data.zip (2.44 GB) [ <a href="https://drive.google.com/file/d/0B8t-UP9PHFm9U0ZYa0JINUw1S3M/view?usp=sharing" target="_blank">download</a> ] </dd>
+    <dd>- Koc_haptic_HHI_data.zip (2.44 GB) [ <a href="https://www.dropbox.com/s/zaq3z7l609va9li/Koc_haptic_HHI_data.zip?dl=0" target="_blank">download</a> ] </dd>
 <dt>+ Videos</dt>
     <dd>- Due to large data size, the videos are not available online. However, you can reconstruct the simulated trials by running <a href="https://github.com/aysekyz/HHIBehaviorDataset/blob/master/data/simulateTrials.zip">this</a> Matlab code. </dd>
 <dt>+ Labelled Feature Sets</dt> 
