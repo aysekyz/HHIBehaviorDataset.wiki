@@ -52,6 +52,27 @@ During the experiment, the subjects are presented with two different scenes to o
     <dd>- Koc_haptic_HHI_data.zip (2.44 GB) [ <a href="https://www.dropbox.com/s/zaq3z7l609va9li/Koc_haptic_HHI_data.zip?dl=0" target="_blank">download</a> ] </dd>
 <dt>+ Videos</dt>
     <dd>- Due to large data size, the videos are not available online. However, you can reconstruct the simulated trials by running <a href="https://github.com/aysekyz/HHIBehaviorDataset/blob/master/data/simulateTrials.zip">this</a> Matlab code. </dd>
+    
+<dt>+ Annotations 
+    <dd>- annotations.mat (39 KB) [ <a href="https://www.dropbox.com/s/zaq3z7l609va9li/Koc_haptic_HHI_data.zip?dl=0" target="_blank">download</a> ]</dd>
+    <dd>- columns 1 and 2: timestamps of the start and the end of the annotation</dd>
+    <dd>- column 3: duration of the timestamp</dd>
+    <dd>- column 4: labels C1--C6</dd>
+    <dd>- column 5: the file to which the annotation is related. The index is computed using the following code (the index is the number in column 5)</dd>
+
+```
+for sc = SCENES % [1 3] straight and bifurcated
+    for user = USERS % [1 3:21] -- user 2 was missing, but we still have 20 users 
+        for trial = 1:TRIAL_COUNT % 10
+           index = index +1;
+        end
+    end
+end
+```
+
+<dd></dd>
+</dt> 
+
 <dt>+ Labelled Feature Sets</dt> 
 	<dd>The feature sets are stored as Matlab .mat files, each of which is a 6x1 cell array. Cells 1 to 6 respectively contain instances from classes C1 to C6 as depicted in Fig. 2 above.</dd>
         <dd>- Combined and Individual Feature Sets (16.7 MB) [ <a href="https://github.com/aysekyz/HHIBehaviorDataset/blob/master/data/featureSets.zip" target="_blank">download</a> ] </dd>
